@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>رحلتنا 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- القلوب المتحركة -->
+<div class="hearts">
+  <span>❤️</span><span>💖</span><span>💝</span>
+  <span>💘</span><span>💗</span><span>💖</span>
+  <span>💘</span><span>💗</span><span>💖</span>
+  <span>💘</span><span>❤️</span><span>💗</span><span>💖</span>
+</div>
+
+<!-- 1️⃣ صفحة كلمة السر -->
+<div class="page" id="passwordPage">
+  <h2 style="color: rgb(111, 8, 72);">Enter Password 🔒</h2>
+  <h2 style="color: brown;"> Unlock your love story </h2>
+  <input type="password" id="password" placeholder="ادخل كلمة السر">
+  <button onclick="checkPassword()">UNlock 🔒➡️</button>
+</div>
+
+<!-- 2️⃣ صفحة الترحيب -->
+<div class="page" id="welcomePage">
+  <h1>أهلاً بك في رحلتنا 💗</h1>
+  <p>
+    عايز اقولك اني بحبك وحقك عليا من اي حاجه مضيقا كي منك وحبيت اعمل الهديه الجديده دي علشان تكون معانا ديما وبقولك انتي كل حاجه في حياتي ربنا يخليكي ليا انتي حبيبتي كل حاجه ليا عقبال العمر كلو سوا يحبيبه قلبي وربنا يخليكي ليا وميحرمنيش منك بحبككك
+
+    تعالي نشوف كام ميموري كده مع بعض **
+  </p>
+  <button onclick="startJourney()">ابدأ الرحلة 🚀</button>
+</div>
+ 
+<!-- 3️⃣ صفحة الفيديوهات -->
+<div class="page" id="videoPage">
+  <h1>فيديوهاتنا 💖</h1>
+  <div class="videoContainer">
+    <video controls width="300">
+      <source src="ss.mp4" type="video/mp4">
+    </video>
+    <video controls width="300">
+      <source src="video2.mp4" type="video/mp4">
+      <source src="pp.mp4" type="video/mp4">
+    </video>
+  </div>
+  <button onclick="showPhotos()">ادخل للصور 📸</button>
+</div>
+
+<!-- 4️⃣ صفحة الصور -->
+<div class="page" id="photoPage">
+  <h1>ذكرياتنا 💗</h1>
+  <div class="photoContainer">
+    <img src="photo1.jpg.jpeg" width="150">
+    <img src="photo2.jpg..jpeg" width="150">
+    <img src="photo3.jpg.jpeg" width="150">
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
